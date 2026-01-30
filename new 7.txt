@@ -1,0 +1,296 @@
+1. INTRO (Tell me about yourself)
+
+Say this:
+
+I have around three years of experience in IT services and analytics, mainly working in data support and automation-related activities. Recently, I’ve been involved in internal POCs focused on document-based Q&A solutions. I’m happy to walk through my work and discuss how it aligns with the current requirement.
+
+🔹 2. PROJECT OVERVIEW (Dynamic Q&A Chatbot)
+
+If Rizvi asks “Explain your project”:
+
+It was a document-based Q&A chatbot built as a Proof of Concept. The objective was to convert unstructured business documents into searchable knowledge and provide context-aware answers to user questions.
+
+🔹 3. END-TO-END FLOW (Say step by step)
+
+First, documents such as PDFs are ingested.
+The content is cleaned and split into chunks.
+These chunks are converted into embeddings using pre-trained models.
+The embeddings are stored in a vector database.
+When a query comes in, relevant chunks are retrieved using similarity search.
+That context is passed to the language model to generate the final response.
+
+🔹 4. YOUR ROLE & RESPONSIBILITIES
+
+If he asks “What did you work on?”:
+
+I worked on document preprocessing, chunking, embedding generation, vector storage, prompt design, basic API integration, and response validation as part of a collaborative POC.
+
+🔹 5. RAG (Retrieval-Augmented Generation)
+
+If asked:
+
+RAG means retrieving relevant information from documents first and then using that context to generate more accurate, grounded responses.
+
+🔹 6. MACHINE LEARNING
+
+If he asks “Where is ML involved?”:
+
+Machine learning was used through pre-trained embedding and language models. There was no custom model training involved.
+
+🔹 7. TOOLS & TECHNOLOGIES
+
+If asked:
+
+Python was used for scripting and integration. LangChain concepts were used for managing prompts and workflows. Qdrant was used for vector storage, and Docker was used to containerize the POC setup.
+
+🔹 8. DEPLOYMENT
+
+If asked “How was it deployed?”:
+
+Deployment was limited to a POC-level setup. Components were containerized using Docker and tested internally. It was not a production deployment.
+
+🔹 9. CLOUD / AWS
+
+If asked:
+
+The architecture is cloud-compatible. Services like object storage and compute services are relevant, but the focus was on validating functionality rather than cloud optimization.
+
+🔹 10. PRODUCTION / SCALABILITY
+
+If asked:
+
+This was a functional POC. Production aspects like CI/CD, monitoring, security hardening, and scalability were outside the scope.
+
+🔹 11. TITLE QUESTION (Data Scientist | GenAI Engineer)
+
+If he asks about the title:
+
+The title reflects the nature of the work I was involved in. My actual contribution was hands-on POC and support work around document-based Q&A workflows.
+
+🔹 12. IF YOU DON’T KNOW SOMETHING (VERY IMPORTANT)
+
+Use this exact line:
+
+I don’t have the exact detail on that right now, but I understand the approach at a high level and can follow up if needed.
+
+🔹 13. HOW TO END THE CALL
+
+Thank you for the discussion. Please let me know the next steps or if you need any additional information from my side.
+
+
+❓ “Have you used AWS EC2 or Lambda?”
+
+SAFE ANSWER:
+
+I have a high-level understanding of EC2 and Lambda. For this POC, the focus was on functionality. The architecture is cloud-compatible, and services like EC2 for running containers or Lambda for lightweight processing are applicable.
+
+❌ Don’t say you configured IAM/VPC
+✅ Say “architecture-aligned”
+
+2️⃣ Machine Learning Algorithms
+❓ “Which ML algorithms did you use?”
+
+SAFE ANSWER:
+
+No custom ML algorithms were trained. The project used pre-trained embedding models and language models. ML concepts involved text preprocessing, embeddings, and similarity search.
+
+If pushed:
+
+Algorithms like cosine similarity are used internally for vector search.
+
+3️⃣ Prompt Style
+❓ “Which prompting style did you follow?”
+
+SAFE ANSWER (MEMORIZE):
+
+Mainly system and user prompts with clear instructions. Prompts were structured to include retrieved context and guide the model to answer only from provided data.
+
+If he asks more:
+
+We focused on instruction-based prompting, not complex prompt chaining.
+
+4️⃣ Vector Database
+❓ “Which vector DB did you use?”
+
+SAFE ANSWER:
+
+Qdrant was used as the vector database for storing and retrieving embeddings.
+
+If asked “why Qdrant?”:
+
+It’s lightweight, fast for similarity search, and suitable for POCs.
+
+5️⃣ LLMs Used
+❓ “Which LLMs did you mostly use?”
+
+SAFE ANSWER:
+
+Mostly open-source or hosted LLMs such as Mistral, Gemma, and GPT models depending on availability and testing needs.
+
+❌ Don’t say “fine-tuned models”
+❌ Don’t say “custom training”
+
+6️⃣ Embedding Models
+❓ “Which embedding models did you use?”
+
+SAFE ANSWER:
+
+Pre-trained embedding models such as OpenAI embeddings or local embeddings via Ollama were used depending on the setup.
+
+If he asks “why embeddings?”:
+
+They help convert text into numerical vectors for semantic search.
+
+7️⃣ Chunking Strategy
+❓ “What chunk size did you use?”
+
+SAFE ANSWER (VERY IMPORTANT):
+
+Chunk size was tuned based on document type, typically a few hundred tokens with some overlap to preserve context.
+
+If he asks numbers:
+
+Around 300–500 tokens with overlap.
+
+That’s a standard industry answer ✅
+
+8️⃣ API Development
+❓ “Did you develop APIs?”
+
+SAFE ANSWER:
+
+Yes, basic Python-based APIs were developed to accept queries and return responses from the Q&A pipeline. It was POC-level request–response handling.
+
+If asked framework:
+
+Lightweight Python APIs.
+
+(Only say FastAPI/Flask if he asks directly.)
+
+9️⃣ Docker & Deployment
+❓ “How did you deploy?”
+
+SAFE ANSWER (MEMORIZE):
+
+Components were containerized using Docker to ensure consistency. Deployment was limited to internal POC environments, not production.
+
+If he asks cloud deployment:
+
+Cloud deployment was not in scope; focus was validating functionality.
+
+🔟 LangChain Concepts
+❓ “Which LangChain concepts did you use?”
+
+SAFE ANSWER:
+
+LangChain was used for managing document loaders, text splitters, embedding pipelines, and chaining retrieval with response generation.
+
+1️⃣1️⃣ Agent Workflows
+❓ “Did you use agents?”
+
+SAFE ANSWER:
+
+Basic agent concepts were explored, mainly tool usage and step-by-step reasoning. Complex multi-agent orchestration was not part of the scope.
+
+1️⃣2️⃣ ML-Related Tasks
+❓ “What ML-related tasks did you handle?”
+
+SAFE ANSWER:
+
+Text preprocessing, embedding generation, similarity-based retrieval, and response validation.
+
+🛡️ GOLDEN SAFETY LINE (USE ANYTIME)
+
+If he asks something too deep:
+
+I haven’t worked on that directly yet, but I understand the approach at a high level and can pick it up quickly.
+
+
+🔹 1️⃣ Python
+
+If asked: “How do you use Python?”
+
+I use Python mainly for data processing, automation, and building GenAI workflows. It’s used for document handling, embedding generation, API integration, and orchestration of the Q&A pipeline.
+
+✅ Safe
+✅ True
+❌ No over-claim
+
+🔹 2️⃣ GenAI
+
+If asked: “What do you mean by GenAI experience?”
+
+GenAI experience mainly involves working with pre-trained language models to generate responses using retrieved context, rather than training models from scratch.
+
+🔹 3️⃣ RAG Pipelines
+
+If asked: “Explain RAG pipeline”
+
+RAG pipelines retrieve relevant information from documents using embeddings and vector search, and then pass that context to the language model to generate grounded responses.
+
+(Stop here. This is enough.)
+
+🔹 4️⃣ LangChain, Text Splitters, PDF Loaders
+
+If asked: “How did you use LangChain?”
+
+LangChain was used for document loading, text splitting, embedding workflows, and chaining retrieval with response generation.
+
+If asked deeper:
+
+Mainly core components, not advanced multi-agent orchestration.
+
+🔹 5️⃣ Embeddings (OpenAI, Ollama)
+
+If asked: “What are embeddings and which did you use?”
+
+Embeddings convert text into numerical vectors for semantic search. I used pre-trained embeddings from OpenAI and local embeddings via Ollama depending on the setup.
+
+🔹 6️⃣ Vector Databases (Qdrant)
+
+If asked: “Why Qdrant?”
+
+Qdrant was used to store embeddings and perform similarity-based retrieval. It’s lightweight and suitable for POC implementations.
+
+🔹 7️⃣ Prompt Engineering
+
+If asked: “What kind of prompts did you write?”
+
+Mainly instruction-based prompts with system and user roles, guiding the model to answer only using retrieved document context.
+
+If asked more:
+
+Focus was clarity and grounding, not complex prompt chains.
+
+🔹 8️⃣ Local LLMs (Mistral, Llama via Ollama)
+
+If asked: “Why local LLMs?”
+
+Local LLMs were used mainly for testing and experimentation, especially when external APIs were not required.
+
+❌ Don’t say “fine-tuning”
+❌ Don’t say “custom training”
+
+🔹 9️⃣ ML Basics (Regression, Classification, Clustering)
+
+If asked: “Did you apply ML algorithms?”
+
+I have conceptual understanding of ML algorithms like regression, classification, and clustering. In this project, ML usage was mainly through embeddings and similarity search rather than custom model training.
+
+🔹 🔟 Text Preprocessing (Cleaning, Tokenization)
+
+If asked: “What preprocessing did you do?”
+
+Text preprocessing involved cleaning documents, removing noise, tokenization, and chunking to improve embedding and retrieval quality.
+
+🛡️ GOLDEN SAFETY LINE (USE ANYTIME)
+
+If he asks something you didn’t do:
+
+I haven’t worked on that directly yet, but I understand the concept at a high level and can pick it up quickly.
+
+✅ ONE-LINE SUMMARY (VERY USEFUL)
+
+If he asks “Summarize your skills”, say:
+
+My skills are mainly around Python-based GenAI workflows, document processing, embeddings, vector search, and prompt-driven Q&A systems at a POC level.
